@@ -231,8 +231,8 @@ smart-assistant\
 ├─ web\index.html    界面（单文件，改样式改这里）
 ├─ 启动助手.bat      双击启动
 ├─ memory.db         记忆库（自动生成，删掉即清空）
-├─ README.md         开发者向说明：技术选型、踩坑记录
-└─ 使用说明.md       本文件
+├─ README.md         本文件：完整使用说明
+└─ README-dev.md     开发者笔记：技术选型、踩坑记录（不入仓库）
 ```
 
 ---
