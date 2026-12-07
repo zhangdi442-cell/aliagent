@@ -1,0 +1,26 @@
+# 记忆库里有个人偏好和身份信息，不要上传
+memory.db
+memory.db-journal
+memory.db-wal
+memory.db-shm
+*.db
+*.sqlite
+*.sqlite3
+
+# 密钥类配置
+.env
+.env.*
+config.local.*
+secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 日志与临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
